@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.npm-cache/
+.lavalink/
+.aurora/
+plugins/
+logs/
+*.log
+/Lavalink.jar
+/application.yml
+/lavalink/Lavalink.jar
+/lavalink/application.yml
+/lavalink/start.ps1

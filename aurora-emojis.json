@@ -1,0 +1,396 @@
+{
+  "emojis": [
+    {
+      "name": "aurora_audio_wave",
+      "id": "1582838703834005545",
+      "animated": true,
+      "discordMarkup": "<a:aurora_audio_wave:1582838703834005545>",
+      "unicodeFallback": "〰️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838703834005545.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_broadcast",
+      "id": "1582838694749016154",
+      "animated": true,
+      "discordMarkup": "<a:aurora_broadcast:1582838694749016154>",
+      "unicodeFallback": "📡",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838694749016154.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_connecting",
+      "id": "1582838687274635344",
+      "animated": true,
+      "discordMarkup": "<a:aurora_connecting:1582838687274635344>",
+      "unicodeFallback": "🔌",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838687274635344.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_headphone_bounce",
+      "id": "1582838680664674404",
+      "animated": true,
+      "discordMarkup": "<a:aurora_headphone_bounce:1582838680664674404>",
+      "unicodeFallback": "🎧",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838680664674404.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_liked",
+      "id": "1582838674490658987",
+      "animated": true,
+      "discordMarkup": "<a:aurora_liked:1582838674490658987>",
+      "unicodeFallback": "💗",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838674490658987.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_loading",
+      "id": "1582838667364536351",
+      "animated": true,
+      "discordMarkup": "<a:aurora_loading:1582838667364536351>",
+      "unicodeFallback": "⌛",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838667364536351.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_next_track",
+      "id": "1582838660821291018",
+      "animated": true,
+      "discordMarkup": "<a:aurora_next_track:1582838660821291018>",
+      "unicodeFallback": "⏭️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838660821291018.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_online",
+      "id": "1582838653816807546",
+      "animated": true,
+      "discordMarkup": "<a:aurora_online:1582838653816807546>",
+      "unicodeFallback": "🟢",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838653816807546.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_playing",
+      "id": "1582838643008077965",
+      "animated": true,
+      "discordMarkup": "<a:aurora_playing:1582838643008077965>",
+      "unicodeFallback": "🎶",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838643008077965.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_searching",
+      "id": "1582838635164733460",
+      "animated": true,
+      "discordMarkup": "<a:aurora_searching:1582838635164733460>",
+      "unicodeFallback": "🔎",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838635164733460.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_sparkle",
+      "id": "1582838626449104956",
+      "animated": true,
+      "discordMarkup": "<a:aurora_sparkle:1582838626449104956>",
+      "unicodeFallback": "✨",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838626449104956.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_vinyl",
+      "id": "1582838609667690747",
+      "animated": true,
+      "discordMarkup": "<a:aurora_vinyl:1582838609667690747>",
+      "unicodeFallback": "💿",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582838609667690747.webp?size=64&animated=true"
+    },
+    {
+      "name": "aurora_autoplay",
+      "id": "1582839908806959114",
+      "animated": false,
+      "discordMarkup": "<:aurora_autoplay:1582839908806959114>",
+      "unicodeFallback": "🔄",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839908806959114.webp?size=64"
+    },
+    {
+      "name": "aurora_back",
+      "id": "1582839676153237544",
+      "animated": false,
+      "discordMarkup": "<:aurora_back:1582839676153237544>",
+      "unicodeFallback": "◀️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839676153237544.webp?size=64"
+    },
+    {
+      "name": "aurora_bass",
+      "id": "1582839669480226896",
+      "animated": false,
+      "discordMarkup": "<:aurora_bass:1582839669480226896>",
+      "unicodeFallback": "🔊",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839669480226896.webp?size=64"
+    },
+    {
+      "name": "aurora_discover",
+      "id": "1582839635308970205",
+      "animated": false,
+      "discordMarkup": "<:aurora_discover:1582839635308970205>",
+      "unicodeFallback": "🧭",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839635308970205.webp?size=64"
+    },
+    {
+      "name": "aurora_error",
+      "id": "1582839625242648627",
+      "animated": false,
+      "discordMarkup": "<:aurora_error:1582839625242648627>",
+      "unicodeFallback": "❌",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839625242648627.webp?size=64"
+    },
+    {
+      "name": "aurora_filters",
+      "id": "1582839580229369886",
+      "animated": false,
+      "discordMarkup": "<:aurora_filters:1582839580229369886>",
+      "unicodeFallback": "🎚️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839580229369886.webp?size=64"
+    },
+    {
+      "name": "aurora_forward",
+      "id": "1582839572453261374",
+      "animated": false,
+      "discordMarkup": "<:aurora_forward:1582839572453261374>",
+      "unicodeFallback": "▶️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839572453261374.webp?size=64"
+    },
+    {
+      "name": "aurora_headphones",
+      "id": "1582839565692047471",
+      "animated": false,
+      "discordMarkup": "<:aurora_headphones:1582839565692047471>",
+      "unicodeFallback": "🎧",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839565692047471.webp?size=64"
+    },
+    {
+      "name": "aurora_heart",
+      "id": "1582839556389212272",
+      "animated": false,
+      "discordMarkup": "<:aurora_heart:1582839556389212272>",
+      "unicodeFallback": "❤️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839556389212272.webp?size=64"
+    },
+    {
+      "name": "aurora_help",
+      "id": "1582839160384004117",
+      "animated": false,
+      "discordMarkup": "<:aurora_help:1582839160384004117>",
+      "unicodeFallback": "❔",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839160384004117.webp?size=64"
+    },
+    {
+      "name": "aurora_info",
+      "id": "1582839151311589496",
+      "animated": false,
+      "discordMarkup": "<:aurora_info:1582839151311589496>",
+      "unicodeFallback": "ℹ️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839151311589496.webp?size=64"
+    },
+    {
+      "name": "aurora_library",
+      "id": "1582839139441578108",
+      "animated": false,
+      "discordMarkup": "<:aurora_library:1582839139441578108>",
+      "unicodeFallback": "📚",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839139441578108.webp?size=64"
+    },
+    {
+      "name": "aurora_lock",
+      "id": "1582839132441280714",
+      "animated": false,
+      "discordMarkup": "<:aurora_lock:1582839132441280714>",
+      "unicodeFallback": "🔒",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839132441280714.webp?size=64"
+    },
+    {
+      "name": "aurora_lyrics",
+      "id": "1582839123901808780",
+      "animated": false,
+      "discordMarkup": "<:aurora_lyrics:1582839123901808780>",
+      "unicodeFallback": "📝",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839123901808780.webp?size=64"
+    },
+    {
+      "name": "aurora_music",
+      "id": "1582839117664882688",
+      "animated": false,
+      "discordMarkup": "<:aurora_music:1582839117664882688>",
+      "unicodeFallback": "🎵",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839117664882688.webp?size=64"
+    },
+    {
+      "name": "aurora_mute",
+      "id": "1582839107774586890",
+      "animated": false,
+      "discordMarkup": "<:aurora_mute:1582839107774586890>",
+      "unicodeFallback": "🔇",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839107774586890.webp?size=64"
+    },
+    {
+      "name": "aurora_next",
+      "id": "1582839102141636659",
+      "animated": false,
+      "discordMarkup": "<:aurora_next:1582839102141636659>",
+      "unicodeFallback": "⏭️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839102141636659.webp?size=64"
+    },
+    {
+      "name": "aurora_pause",
+      "id": "1582839096899014796",
+      "animated": false,
+      "discordMarkup": "<:aurora_pause:1582839096899014796>",
+      "unicodeFallback": "⏸️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839096899014796.webp?size=64"
+    },
+    {
+      "name": "aurora_play",
+      "id": "1582839090821468394",
+      "animated": false,
+      "discordMarkup": "<:aurora_play:1582839090821468394>",
+      "unicodeFallback": "▶️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839090821468394.webp?size=64"
+    },
+    {
+      "name": "aurora_playlist",
+      "id": "1582839084785606797",
+      "animated": false,
+      "discordMarkup": "<:aurora_playlist:1582839084785606797>",
+      "unicodeFallback": "🎼",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839084785606797.webp?size=64"
+    },
+    {
+      "name": "aurora_previous",
+      "id": "1582839078884344018",
+      "animated": false,
+      "discordMarkup": "<:aurora_previous:1582839078884344018>",
+      "unicodeFallback": "⏮️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839078884344018.webp?size=64"
+    },
+    {
+      "name": "aurora_privacy",
+      "id": "1582840384697143347",
+      "animated": false,
+      "discordMarkup": "<:aurora_privacy:1582840384697143347>",
+      "unicodeFallback": "🛡️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840384697143347.webp?size=64"
+    },
+    {
+      "name": "aurora_profile",
+      "id": "1582840367571538010",
+      "animated": false,
+      "discordMarkup": "<:aurora_profile:1582840367571538010>",
+      "unicodeFallback": "👤",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840367571538010.webp?size=64"
+    },
+    {
+      "name": "aurora_queue",
+      "id": "1582840274936144034",
+      "animated": false,
+      "discordMarkup": "<:aurora_queue:1582840274936144034>",
+      "unicodeFallback": "📋",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840274936144034.webp?size=64"
+    },
+    {
+      "name": "aurora_radio",
+      "id": "1582840249258868908",
+      "animated": false,
+      "discordMarkup": "<:aurora_radio:1582840249258868908>",
+      "unicodeFallback": "📻",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840249258868908.webp?size=64"
+    },
+    {
+      "name": "aurora_repeat",
+      "id": "1582840228484223017",
+      "animated": false,
+      "discordMarkup": "<:aurora_repeat:1582840228484223017>",
+      "unicodeFallback": "🔁",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840228484223017.webp?size=64"
+    },
+    {
+      "name": "aurora_repeat_one",
+      "id": "1582840198340018376",
+      "animated": false,
+      "discordMarkup": "<:aurora_repeat_one:1582840198340018376>",
+      "unicodeFallback": "🔂",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840198340018376.webp?size=64"
+    },
+    {
+      "name": "aurora_replay",
+      "id": "1582840163577368660",
+      "animated": false,
+      "discordMarkup": "<:aurora_replay:1582840163577368660>",
+      "unicodeFallback": "↩️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840163577368660.webp?size=64"
+    },
+    {
+      "name": "aurora_search",
+      "id": "1582840126587936809",
+      "animated": false,
+      "discordMarkup": "<:aurora_search:1582840126587936809>",
+      "unicodeFallback": "🔍",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840126587936809.webp?size=64"
+    },
+    {
+      "name": "aurora_settings",
+      "id": "1582840118979338732",
+      "animated": false,
+      "discordMarkup": "<:aurora_settings:1582840118979338732>",
+      "unicodeFallback": "⚙️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840118979338732.webp?size=64"
+    },
+    {
+      "name": "aurora_shuffle",
+      "id": "1582840082438688998",
+      "animated": false,
+      "discordMarkup": "<:aurora_shuffle:1582840082438688998>",
+      "unicodeFallback": "🔀",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840082438688998.webp?size=64"
+    },
+    {
+      "name": "aurora_stop",
+      "id": "1582840050109124829",
+      "animated": false,
+      "discordMarkup": "<:aurora_stop:1582840050109124829>",
+      "unicodeFallback": "⏹️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840050109124829.webp?size=64"
+    },
+    {
+      "name": "aurora_success",
+      "id": "1582840035483586630",
+      "animated": false,
+      "discordMarkup": "<:aurora_success:1582840035483586630>",
+      "unicodeFallback": "✅",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840035483586630.webp?size=64"
+    },
+    {
+      "name": "aurora_volume",
+      "id": "1582840001635295272",
+      "animated": false,
+      "discordMarkup": "<:aurora_volume:1582840001635295272>",
+      "unicodeFallback": "🔊",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582840001635295272.webp?size=64"
+    },
+    {
+      "name": "aurora_volume_low",
+      "id": "1582839976448753704",
+      "animated": false,
+      "discordMarkup": "<:aurora_volume_low:1582839976448753704>",
+      "unicodeFallback": "🔉",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839976448753704.webp?size=64"
+    },
+    {
+      "name": "aurora_warning",
+      "id": "1582839944567586977",
+      "animated": false,
+      "discordMarkup": "<:aurora_warning:1582839944567586977>",
+      "unicodeFallback": "⚠️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839944567586977.webp?size=64"
+    },
+    {
+      "name": "aurora_waveform",
+      "id": "1582839928537219252",
+      "animated": false,
+      "discordMarkup": "<:aurora_waveform:1582839928537219252>",
+      "unicodeFallback": "〰️",
+      "imageUrl": "https://cdn.discordapp.com/emojis/1582839928537219252.webp?size=64"
+    }
+  ]
+}

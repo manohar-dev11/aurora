@@ -1,0 +1,38 @@
+server:
+  address: ${LAVALINK_ADDRESS:127.0.0.1}
+  port: 2333
+
+lavalink:
+  plugins:
+    - dependency: dev.lavalink.youtube:youtube-plugin:2.0.0-rc.1
+      repository: https://maven.lavalink.dev/releases
+      snapshot: false
+  server:
+    password: ${LAVALINK_PASSWORD}
+    sources:
+      youtube: false
+      bandcamp: false
+      soundcloud: false
+      twitch: false
+      vimeo: false
+      nico: false
+      http: false
+      local: false
+    playerUpdateInterval: 1
+
+plugins:
+  youtube:
+    enabled: true
+    allowSearch: true
+    allowDirectVideoIds: true
+    allowDirectPlaylistIds: true
+    clients:
+      - MUSIC
+      - WEB
+      - IOS
+      - ANDROID_VR
+      - WEBEMBEDDED
+
+logging:
+  request:
+    enabled: false

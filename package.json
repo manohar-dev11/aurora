@@ -1,0 +1,20 @@
+{
+  "name": "aurora-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node --env-file=.env src/bot.js",
+    "register": "node --env-file=.env src/register.js",
+    "lavalink": "node scripts/lavalink.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "discord.js": "14.29.0",
+    "lavalink-client": "2.11.3"
+  }
+}
